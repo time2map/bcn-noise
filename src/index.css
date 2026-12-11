@@ -190,3 +190,16 @@ body,
     display: none;
   }
 }
+
+/* Cookie banner (time2map.com/embed/consent.js, see index.html): bottom left above the Mapbox logo; the
+   bottom right corner holds the zoom buttons and the attribution. Below lg the panel takes the bottom of the
+   screen, so the banner goes under the top row. */
+body > .consent-banner.is-embed {
+  bottom: 40px;
+}
+@media (max-width: 1023px) {
+  body > .consent-banner.is-embed {
+    top: 64px;
+    bottom: auto;
+  }
+}
