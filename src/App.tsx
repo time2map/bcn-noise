@@ -83,6 +83,14 @@ export default function App() {
           <Switch id="noise-layer" checked={noise} onCheckedChange={setNoise} />
         </div>
         <Legend period={period} />
+        <a
+          href="https://time2map.com/privacy-policy"
+          target="_blank"
+          rel="noopener"
+          className="-my-1 justify-self-start py-1 text-[11px] leading-none text-muted-foreground hover:text-foreground hover:underline"
+        >
+          Privacy Policy ↗︎
+        </a>
       </aside>
     </>
   )
